@@ -17,7 +17,7 @@ This React Native Firebase starter contains a few key features that all apps bac
 ## Getting Started (with Expo)
 
 ```
-git clone https://github.com/instamobile/react-native-firebase.git
+git clone https://github.com/useratnns/react-native-firebase.git
 cd react-native-firebase
 npm install
 npx expo start
@@ -28,7 +28,7 @@ npx expo start
 If you prefer using React Native CLI, you'll need to eject from Expo first:
 
 ```
-git clone https://github.com/instamobile/react-native-firebase.git
+git clone https://github.com/useratnns/react-native-firebase.git
 cd react-native-firebase
 npx expo prebuild
 npm install
